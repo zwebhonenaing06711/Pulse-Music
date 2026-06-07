@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Pulse Music concert poster mockup</title>
+  <desc id="desc">A framed concert poster design using the Pulse Music logo and blue stage lights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#D0E3FF"/>
+    </linearGradient>
+    <linearGradient id="poster" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081F5C"/>
+      <stop offset="0.62" stop-color="#334EAC"/>
+      <stop offset="1" stop-color="#7096D1"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#081F5C" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" rx="46" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="276" y="64" width="348" height="540" rx="20" fill="#F9FCFF"/>
+    <rect x="296" y="86" width="308" height="496" rx="12" fill="url(#poster)"/>
+    <path d="M329 486 C390 424 493 424 570 486" stroke="#D0E3FF" stroke-width="8" fill="none" opacity="0.8"/>
+    <path d="M344 460 C404 403 493 403 556 460" stroke="#F9FCFF" stroke-width="5" fill="none" opacity="0.7"/>
+    <circle cx="372" cy="220" r="54" fill="#D0E3FF" opacity="0.17"/>
+    <circle cx="524" cy="178" r="80" fill="#7096D1" opacity="0.18"/>
+    <image href="logo.png" x="370" y="132" width="160" height="100" preserveAspectRatio="xMidYMid meet"/>
+    <text x="450" y="288" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="700" fill="#F9FCFF">PULSE MUSIC</text>
+    <text x="450" y="328" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="24" fill="#D0E3FF">LIVE AT APU</text>
+    <text x="450" y="375" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="18" fill="#F9FCFF">MAIN STAGE | 7:30 PM</text>
+    <rect x="354" y="407" width="192" height="42" rx="21" fill="#F9FCFF"/>
+    <text x="450" y="435" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="18" font-weight="700" fill="#081F5C">2026 EDITION</text>
+  </g>
+  <text x="54" y="630" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#081F5C">Limited Poster</text>
+  <text x="54" y="665" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#334EAC">A3 event artwork for concert fans</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Pulse Music tote bag mockup</title>
+  <desc id="desc">A clean light blue tote bag with the Pulse Music logo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#E7F1FF"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#D0E3FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#081F5C" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" rx="46" fill="url(#bg)"/>
+  <circle cx="178" cy="164" r="88" fill="#7096D1" opacity="0.18"/>
+  <circle cx="724" cy="476" r="118" fill="#334EAC" opacity="0.1"/>
+  <g filter="url(#shadow)">
+    <path d="M336 202 C350 106 550 106 564 202" stroke="#081F5C" stroke-width="24" fill="none" stroke-linecap="round"/>
+    <path d="M300 200 H600 L642 575 H258 Z" fill="url(#bag)" stroke="#7096D1" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M300 200 H600 L618 360 C515 386 386 386 282 360 Z" fill="#F9FCFF" opacity="0.8"/>
+    <image href="logo.png" x="345" y="292" width="210" height="130" preserveAspectRatio="xMidYMid meet"/>
+    <text x="450" y="474" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="27" font-weight="700" fill="#081F5C">PULSE MUSIC</text>
+    <text x="450" y="508" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="18" fill="#334EAC">carry the rhythm</text>
+  </g>
+  <text x="54" y="630" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#081F5C">Tote Bag</text>
+  <text x="54" y="665" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#334EAC">Reusable event bag for concert essentials</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Pulse Music sticker pack mockup</title>
+  <desc id="desc">A set of music themed stickers using the Pulse Music brand colors.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#D0E3FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#081F5C" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" rx="46" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="206" y="118" width="210" height="150" rx="42" fill="#F9FCFF" stroke="#D0E3FF" stroke-width="8" transform="rotate(-10 311 193)"/>
+    <image href="logo.png" x="246" y="151" width="132" height="82" preserveAspectRatio="xMidYMid meet" transform="rotate(-10 312 192)"/>
+    <circle cx="568" cy="186" r="88" fill="#081F5C"/>
+    <path d="M530 202 C552 172 588 172 610 202" stroke="#D0E3FF" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <circle cx="548" cy="170" r="10" fill="#F9FCFF"/>
+    <circle cx="590" cy="170" r="10" fill="#F9FCFF"/>
+    <rect x="238" y="342" width="170" height="170" rx="44" fill="#334EAC" transform="rotate(9 323 427)"/>
+    <path d="M305 374 V474" stroke="#F9FCFF" stroke-width="18" stroke-linecap="round"/>
+    <path d="M305 376 C352 372 362 408 330 426" stroke="#D0E3FF" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M305 426 C354 424 367 466 322 478" stroke="#D0E3FF" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M502 356 L640 356 L671 455 L571 516 L471 455 Z" fill="#F9FCFF" stroke="#7096D1" stroke-width="8" transform="rotate(-6 571 436)"/>
+    <text x="571" y="425" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="26" font-weight="700" fill="#081F5C" transform="rotate(-6 571 436)">LIVE</text>
+    <text x="571" y="459" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#334EAC" transform="rotate(-6 571 436)">2026</text>
+  </g>
+  <text x="54" y="630" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#081F5C">Sticker Pack</text>
+  <text x="54" y="665" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#334EAC">Music themed digital sticker set</text>
+</svg>

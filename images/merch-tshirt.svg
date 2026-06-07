@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Pulse Music Tour T-Shirt mockup</title>
+  <desc id="desc">A navy concert T-shirt with the Pulse Music logo and blue concert accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="0.55" stop-color="#E7F1FF"/>
+      <stop offset="1" stop-color="#D0E3FF"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081F5C"/>
+      <stop offset="1" stop-color="#334EAC"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#081F5C" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" rx="46" fill="url(#bg)"/>
+  <circle cx="142" cy="126" r="74" fill="#7096D1" opacity="0.23"/>
+  <circle cx="776" cy="570" r="105" fill="#334EAC" opacity="0.11"/>
+  <g filter="url(#shadow)">
+    <path d="M323 126 L388 88 H512 L577 126 L700 186 L642 305 L572 273 L572 570 H328 L328 273 L258 305 L200 186 Z" fill="url(#shirt)"/>
+    <path d="M388 88 C404 126 426 145 450 145 C474 145 496 126 512 88 Z" fill="#D0E3FF" opacity="0.95"/>
+    <path d="M260 306 L201 188 L291 145 L336 234 Z" fill="#081F5C" opacity="0.2"/>
+    <path d="M640 306 L699 188 L609 145 L564 234 Z" fill="#081F5C" opacity="0.2"/>
+    <image href="logo.png" x="364" y="210" width="172" height="110" preserveAspectRatio="xMidYMid meet"/>
+    <text x="450" y="374" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="38" font-weight="700" fill="#F9FCFF">PULSE MUSIC</text>
+    <text x="450" y="418" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#D0E3FF">Campus Concert 2026</text>
+    <path d="M368 462 H532" stroke="#7096D1" stroke-width="10" stroke-linecap="round"/>
+    <path d="M404 496 H496" stroke="#D0E3FF" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="54" y="630" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#081F5C">Tour Tee</text>
+  <text x="54" y="665" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#334EAC">Official Pulse Music merchandise</text>
+</svg>
