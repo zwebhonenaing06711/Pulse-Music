@@ -1,0 +1,11 @@
+Pulse Music Event Guide
+
+This downloadable guide is a front-end prototype resource for the FDD assignment.
+It represents the information pack that concert participants can download before the event.
+
+Sections:
+- Event overview
+- Entry procedures
+- Main stage timing
+- Safety and crowd flow notes
+- Contact information

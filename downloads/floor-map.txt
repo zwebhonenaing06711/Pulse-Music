@@ -1,0 +1,12 @@
+Pulse Music Venue Floor Map
+
+Prototype download file for the Resources page.
+The final website can replace this text file with a designed PDF map.
+
+Zones:
+- Main stage
+- VIP area
+- Merchandise counter
+- Food and drink area
+- First aid counter
+- Exit route
