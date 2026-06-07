@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | Pulse Music</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Pulse Music Logo">
+                <span>Pulse Music</span>
+            </a>
+
+             <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="gallery.html">Gallery</a>
+            <div class="dropdown">
+                    <a href="event.html">Events</a>
+                    <div class="dropdown-content">
+                        <a href="activity.html">Activity</a>
+                        <a href="highlights.html">Highlights</a>
+                    </div>
+                </div>
+                <a class="active" href="resources.html">Resources</a>
+                <a href="news.html">News</a>
+                <a href="merchandise.html">Merchandise</a>
+                <a href="sponsors.html">Sponsors</a>
+                <a href="faq.html">FAQ</a>
+                <a href="register.html">Register</a>
+                <div class="dropdown">
+                    <a href="lineup.html">Lineup</a>
+                    <div class="dropdown-content">
+                      <a href="young-thu.html">Young Thug</a>
+                      <a href="liluzi.html">Lil Uzi Vert</a>
+                      <a href="slayr.html">Slayr</a>
+                      </div>
+                </div>
+                <a href="login.html">Login</a>
+        </nav>
+
+        </div>
+    </header>
+
+  <main>
+    <section class="hero" style="--hero-image: url('images/concert2.jpg');">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">Downloads Centre</span>
+          <h1>Everything concert visitors need before arrival.</h1>
+          <p>Download event guides, venue notes, volunteer briefs, and media materials. Use the search and category filter to find resources quickly.</p>
+        </div>
+        <div class="hero-panel">
+          <strong>Prepared Resources</strong>
+          <span>Prototype files are included so every download button works.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Resource Library</h2>
+        <p>The resources are grouped for participants, volunteers, media teams, and event partners.</p>
+      </div>
+
+      <div class="toolbar">
+        <input class="search-box" id="resourceSearch" type="search" placeholder="Search resources..." aria-label="Search resources">
+        <select class="select-box" id="resourceType" aria-label="Filter resource type">
+          <option value="all">All categories</option>
+          <option value="guide">Guides</option>
+          <option value="venue">Venue</option>
+          <option value="media">Media</option>
+          <option value="volunteer">Volunteer</option>
+        </select>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card resource-card" data-type="guide">
+          <div class="card-body">
+            <div class="resource-icon">PDF</div>
+            <div>
+              <span class="tag">Guide</span>
+              <h3>Event Guide</h3>
+              <p>Overview of Pulse Music, entry flow, stage timing, safety points, and visitor contacts.</p>
+            </div>
+            <a class="primary-btn" href="downloads/event-guide.txt" download>Download</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-type="venue">
+          <div class="card-body">
+            <div class="resource-icon">MAP</div>
+            <div>
+              <span class="tag">Venue</span>
+              <h3>Venue Floor Map</h3>
+              <p>Main stage, merchandise counter, VIP zone, first aid point, and crowd exit route.</p>
+            </div>
+            <a class="primary-btn" href="downloads/floor-map.txt" download>Download</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-type="media">
+          <div class="card-body">
+            <div class="resource-icon">KIT</div>
+            <div>
+              <span class="tag">Media</span>
+              <h3>Media Kit</h3>
+              <p>Brand overview, caption samples, sponsor mention format, and promotional guidelines.</p>
+            </div>
+            <a class="primary-btn" href="downloads/media-kit.txt" download>Download</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-type="volunteer">
+          <div class="card-body">
+            <div class="resource-icon">BRF</div>
+            <div>
+              <span class="tag">Volunteer</span>
+              <h3>Volunteer Brief</h3>
+              <p>Role list for registration helpers, queue support, merchandise booth, and cleanup team.</p>
+            </div>
+            <a class="primary-btn" href="downloads/volunteer-brief.txt" download>Download</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-type="guide">
+          <div class="card-body">
+            <div class="resource-icon">FAQ</div>
+            <div>
+              <span class="tag">Guide</span>
+              <h3>Participant Quick Notes</h3>
+              <p>Short checklist for ID, digital ticket, prohibited items, bag rules, and arrival time.</p>
+            </div>
+            <a class="primary-btn" href="downloads/event-guide.txt" download>Download</a>
+          </div>
+        </article>
+
+        <article class="card resource-card" data-type="venue">
+          <div class="card-body">
+            <div class="resource-icon">STG</div>
+            <div>
+              <span class="tag">Venue</span>
+              <h3>Stage Safety Notes</h3>
+              <p>Basic safety information for standing zones, photo areas, and emergency announcements.</p>
+            </div>
+            <a class="primary-btn" href="downloads/floor-map.txt" download>Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>Pulse Music</strong><br>Resources for participants and non-participants.</div>
+      <div>Search and filtering powered by JavaScript.</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

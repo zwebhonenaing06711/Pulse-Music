@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Highlights & Past Events | Pulse Music</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Pulse Music Logo">
+                <span>Pulse Music</span>
+            </a>
+
+             <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="gallery.html">Gallery</a>
+            <div class="dropdown">
+                    <a class="active" href="event.html">Events</a>
+                    <div class="dropdown-content">
+                        <a href="activity.html">Activity</a>
+                        <a href="highlights.html">Highlights</a>
+                    </div>
+                </div>
+                <a href="resources.html">Resources</a>
+                <a href="news.html">News</a>
+                <a href="merchandise.html">Merchandise</a>
+                <a href="sponsors.html">Sponsors</a>
+                <a href="faq.html">FAQ</a>
+                <a href="register.html">Register</a>
+                <div class="dropdown">
+                    <a href="lineup.html">Lineup</a>
+                    <div class="dropdown-content">
+                      <a href="young-thu.html">Young Thug</a>
+                      <a href="liluzi.html">Lil Uzi Vert</a>
+                      <a href="slayr.html">Slayr</a>
+                      </div>
+                </div>
+                <a href="login.html">Login</a>
+        </nav>
+
+        </div>
+    </header>
+
+  <main>
+    <section class="hero" style="--hero-image: url('images/concert3.jpg');">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">Highlights Archive</span>
+          <h1>Past moments that shaped the Pulse Music stage.</h1>
+          <p>Explore fictional past concerts, audience highlights, photo recaps, and performance achievements from earlier Pulse Music editions.</p>
+        </div>
+        <div class="hero-panel">
+          <strong>Year Filter</strong>
+          <span>Switch between 2024, 2025, and 2026 recap cards.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Past Event Timeline</h2>
+        <p>The archive helps visitors understand the event identity and gives new participants a sense of atmosphere.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" aria-label="Highlight filters">
+          <button class="filter-btn highlight-filter active" data-filter="all" type="button">All Years</button>
+          <button class="filter-btn highlight-filter" data-filter="2026" type="button">2026</button>
+          <button class="filter-btn highlight-filter" data-filter="2025" type="button">2025</button>
+          <button class="filter-btn highlight-filter" data-filter="2024" type="button">2024</button>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="card event-card highlight-card" data-year="2026">
+          <img src="images/concert1.jpg" alt="Pulse Music 2026 concert crowd">
+          <div class="card-body">
+            <span class="tag">2026</span>
+            <h3>Pulse Music: Blue Hour Live</h3>
+            <p>The latest imaginary edition focused on student bands, blue stage lighting, and interactive audience light-stick moments.</p>
+            <div class="stats">
+              <div class="stat"><strong>850</strong>Visitors</div>
+              <div class="stat"><strong>12</strong>Acts</div>
+              <div class="stat"><strong>4</strong>Zones</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card highlight-card" data-year="2025">
+          <img src="images/concert2.jpg" alt="Pulse Music 2025 performance stage">
+          <div class="card-body">
+            <span class="tag">2025</span>
+            <h3>Pulse Music: Campus Echo</h3>
+            <p>This edition introduced a mini acoustic stage and a student DJ closing set that encouraged more cross-course participation.</p>
+            <div class="stats">
+              <div class="stat"><strong>640</strong>Visitors</div>
+              <div class="stat"><strong>9</strong>Acts</div>
+              <div class="stat"><strong>3</strong>Workshops</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card highlight-card" data-year="2024">
+          <img src="images/concert4.jpg" alt="Pulse Music 2024 concert lights">
+          <div class="card-body">
+            <span class="tag">2024</span>
+            <h3>Pulse Music: First Beat</h3>
+            <p>The first fictional Pulse Music event built the concept around student vocals, open-mic culture, and campus community spirit.</p>
+            <div class="stats">
+              <div class="stat"><strong>420</strong>Visitors</div>
+              <div class="stat"><strong>7</strong>Acts</div>
+              <div class="stat"><strong>2</strong>Booths</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="section-header">
+        <h2>Photo Highlights</h2>
+        <p>Click any image to open a larger preview using the shared modal component.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <img class="gallery-img" src="images/stage1.jpg" alt="Blue concert stage">
+          <div class="card-body">
+            <h3>Main Stage</h3>
+            <button class="primary-btn open-modal" type="button" data-title="Main Stage" data-body="The main performance area uses blue lighting to match the Pulse Music palette." data-image="images/stage1.jpg">Preview</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="gallery-img" src="images/stage2.jpg" alt="Concert lighting setup">
+          <div class="card-body">
+            <h3>Lighting Setup</h3>
+            <button class="primary-btn open-modal" type="button" data-title="Lighting Setup" data-body="Stage lighting creates a strong visual identity for music performances and photography." data-image="images/stage2.jpg">Preview</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="gallery-img" src="images/concert3.jpg" alt="Concert audience">
+          <div class="card-body">
+            <h3>Crowd Energy</h3>
+            <button class="primary-btn open-modal" type="button" data-title="Crowd Energy" data-body="Audience participation is shown through light moments, singing sections, and student support." data-image="images/concert3.jpg">Preview</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="gallery-img" src="images/concert4.jpg" alt="Concert performance">
+          <div class="card-body">
+            <h3>Live Performance</h3>
+            <button class="primary-btn open-modal" type="button" data-title="Live Performance" data-body="The archive captures imagined student performances from previous Pulse Music editions." data-image="images/concert4.jpg">Preview</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="infoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="modal-head">
+        <h2 id="modalTitle">Highlight Preview</h2>
+        <button class="close-btn close-modal" type="button" aria-label="Close">x</button>
+      </div>
+      <img id="modalImage" class="hide" src="" alt="">
+      <div class="card-body">
+        <p id="modalBody"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>Pulse Music</strong><br>Past event archive and concert recap page.</div>
+      <div>Filters and image preview demonstrate JavaScript interaction.</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
